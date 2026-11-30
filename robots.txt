@@ -1,0 +1,5 @@
+# Rastreamento liberado de propósito: os buscadores precisam acessar a página
+# para ler a diretiva noindex (meta robots e cabeçalho X-Robots-Tag).
+# Bloquear aqui impediria que eles vissem o noindex.
+User-agent: *
+Disallow:
