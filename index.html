@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-E9Bqwa1Ur4CH7keKT2pswma5uPdkQiglWu2oQhzKLKc=' 'sha256-Qu7qn8sapUmCm5BfH9FH5Y2HqXzJ8j4r3YTaL160Lh4='; style-src 'sha256-FnGPfiV1VLOHqRHnZ5dRJ9IzTsnoEhJyLn2j/r9zhs0='; img-src 'self'; font-src 'self'; frame-src https://www.openstreetmap.org; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-E9Bqwa1Ur4CH7keKT2pswma5uPdkQiglWu2oQhzKLKc=' 'sha256-Qu7qn8sapUmCm5BfH9FH5Y2HqXzJ8j4r3YTaL160Lh4='; style-src 'sha256-ecpvefcnCWRKFkx4BoOSXg4XRhaU4gyQuLxhNcqQq44='; img-src 'self'; font-src 'self'; frame-src https://www.openstreetmap.org; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
@@ -206,6 +206,8 @@ ul,ol{padding:0;list-style:none}
 .foot ul{display:flex;flex-wrap:wrap;gap:0 20px}
 .foot ul a{display:inline-flex;align-items:center;min-height:44px;font-weight:400}
 .foot-note{margin-top:36px;padding-top:18px;border-top:1px solid var(--line-d);color:var(--mute-d);font-size:.8125rem;line-height:1.5}
+.foot-credit{color:var(--paper);font-weight:600}
+.foot-sep{margin-inline:.4em}
 
 /* Barra de agendamento (celular) */
 .bookbar{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--black);border-top:1px solid var(--line-d);padding:10px max(var(--pad),env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(var(--pad),env(safe-area-inset-left,0px));display:flex;align-items:center;gap:14px}
@@ -616,7 +618,7 @@ ul,ol{padding:0;list-style:none}
         <li><a href="https://www.instagram.com/barbeariasalveman" target="_blank" rel="noopener noreferrer">Instagram @barbeariasalveman</a></li>
       </ul>
     </div>
-    <p class="foot-note">Demonstração comercial não oficial, criada para apresentação à Barbearia Salve Man.</p>
+    <p class="foot-note"><span class="foot-credit">Prévia criada por Dois Pontos Web</span> <span class="foot-sep" aria-hidden="true">·</span> Demonstração comercial não oficial para a Barbearia Salve Man.</p>
   </div>
 </footer>
 
